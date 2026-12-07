@@ -314,18 +314,18 @@ th.tg-sort-header::-moz-selection { background:transparent; }th.tg-sort-header::
     <td class="tg-s8ju">홍성유</td>
   </tr>
   <tr>
+    <td class="tg-s8ju">강민석</td>
+    <td class="tg-s8ju">2013년 2월</td>
+    <td class="tg-s8ju">Understanding the Evapotranspiration Dynamics in East <br>
+                        Asian Forest Ecosystems for Resilient Water Management</td>
+    <td class="tg-s8ju">김준</td>
+  </tr>
+  <tr>
     <td class="tg-s8ju">박세영</td>
     <td class="tg-s8ju">2013년 8월</td>
     <td class="tg-s8ju">Statistical characteristics of singular vectors for <br>
                         tropical cyclones in the western North Pacific</td>
     <td class="tg-s8ju">김현미</td>
-  </tr>
-  <tr>
-    <td class="tg-s8ju">강민석</td>
-    <td class="tg-s8ju">2013년 8월</td>
-    <td class="tg-s8ju">Understanding the Evapotranspiration Dynamics in East <br>
-                        Asian Forest Ecosystems for Resilient Water Management</td>
-    <td class="tg-s8ju">김준</td>
   </tr>
   <tr>
     <td class="tg-s8ju">김주혜</td>
