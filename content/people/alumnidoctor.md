@@ -267,6 +267,13 @@ th.tg-sort-header::-moz-selection { background:transparent; }th.tg-sort-header::
     <td class="tg-s8ju">이태영</td>
   </tr>
   <tr>
+    <td class="tg-s8ju">강민석</td>
+    <td class="tg-s8ju">2013년 2월</td>
+    <td class="tg-s8ju">Understanding the Evapotranspiration Dynamics in East <br>
+                        Asian Forest Ecosystems for Resilient Water Management</td>
+    <td class="tg-s8ju">김준</td>
+  </tr>
+  <tr>
     <td class="tg-s8ju">구명서</td>
     <td class="tg-s8ju">2013년 2월</td>
     <td class="tg-s8ju">Development of an advanced global dynamical core with <br>
@@ -281,13 +288,6 @@ th.tg-sort-header::-moz-selection { background:transparent; }th.tg-sort-header::
                         from OMI with its type Detection from MODIS over East <br>
                         Asia : MODIS와 OMI 위성의 관측으로부터 얻은 O4 흡수정보를 <br>
                         이용한 동아시아 지역의 에어로솔 유효고도 산출</td>
-    <td class="tg-s8ju">김준</td>
-  </tr>
-  <tr>
-    <td class="tg-s8ju">강민석</td>
-    <td class="tg-s8ju">2013년 2월</td>
-    <td class="tg-s8ju">Understanding the Evapotranspiration Dynamics in East <br>
-                        Asian Forest Ecosystems for Resilient Water Management</td>
     <td class="tg-s8ju">김준</td>
   </tr>
   <tr>
